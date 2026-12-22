@@ -16,7 +16,7 @@
 
 | Where | What happened |
 |---|---|
-| **Vignetim** | Run the entire web channel alone in a two-person marketing team. Planned, wrote and built about 3,000 localized pages, with occasional developer support. The web's share of orders grew from under 1% to about 25% in six months. |
+| **Vignetim** | Own the web channel end to end, hands-on, in a two-person marketing team. Planned, wrote and built about 3,000 localized pages, with occasional developer support. The web's share of orders grew from under 1% to about 25% in six months. |
 | **B2B digital health platform** | Rebuilt the site and its programmatic content library. Organic clicks went from about 10 to over 300 a day. |
 | **Legal Templates** (Taroko) | Led technical SEO as Head of Technical SEO. Organic traffic rose 28% in four months, the first recovery after a multi-year decline.\* |
 | **Hubstaff** | Moved the blog to the main domain without losing traffic. It reached 3.6x its earlier level within nine months.\* |
